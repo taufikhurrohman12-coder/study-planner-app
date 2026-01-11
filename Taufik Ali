@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Study Planner App</h1>
+  <p>Aplikasi untuk mengatur jadwal dan progres belajar</p>
+
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="jadwal.html">Jadwal Belajar</a> |
+    <a href="progres.html">Progres</a>
+  </nav>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Jadwal Belajar</title>
+</head>
+<body>
+  <h2>Jadwal Belajar</h2>
+
+  <table border="1">
+    <tr>
+      <th>Hari</th>
+      <th>Mata Pelajaran</th>
+      <th>Waktu</th>
+    </tr>
+    <tr>
+      <td>Senin</td>
+      <td>Informatika</td>
+      <td>08.00</td>
+    </tr>
+  </table>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Jadwal Belajar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Jadwal Belajar Mingguan</h2>
+
+<table>
+  <tr>
+    <th>Hari</th>
+    <th>Mata Pelajaran</th>
+    <th>Materi</th>
+    <th>Waktu</th>
+  </tr>
+  <tr>
+    <td>Senin</td>
+    <td>Informatika</td>
+    <td>Algoritma Dasar</td>
+    <td>08.00–09.30</td>
+  </tr>
+  <tr>
+    <td>Selasa</td>
+    <td>Matematika</td>
+    <td>Logika & Himpunan</td>
+    <td>09.00–10.30</td>
+  </tr>
+  <tr>
+    <td>Rabu</td>
+    <td>Informatika</td>
+    <td>Flowchart Program</td>
+    <td>08.00–09.30</td>
+  </tr>
+  <tr>
+    <td>Kamis</td>
+    <td>Bahasa Indonesia</td>
+    <td>Teks Prosedur</td>
+    <td>10.00–11.30</td>
+  </tr>
+  <tr>
+    <td>Jumat</td>
+    <td>Informatika</td>
+    <td>HTML & CSS Dasar</td>
+    <td>08.00–09.30</td>
+  </tr>
+</table>
+
+<a href="index.html">⬅ Kembali ke Home</a>
+
+</body>
+</html>
+
+  <a href="index.html">Kembali</a>
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Progres Belajar</title>
+</head>
+<body>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Progres Belajar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Progres Belajar</h2>
+
+<ul>
+  <li>Pengenalan Komputer ✔ (Selesai)</li>
+  <li>Algoritma Dasar ✔ (Selesai)</li>
+  <li>Flowchart ⏳ (Proses)</li>
+  <li>HTML Dasar ✔ (Selesai)</li>
+  <li>CSS Dasar ❌ (Belum)</li>
+</ul>
+
+<p style="text-align:center; font-weight:bold;">
+  Total Progress: 90%
+</p>
+
+<a href="index.html">⬅ Kembali ke Home</a>
+
+</body>
+</html>
+
+  <ul>
+    <li>Algoritma Dasar ✔</li>
+    <li>Flowchart ❌</li>
+    <li>HTML Dasar ✔</li>
+  </ul>
+
+  <p>Progres: 66%</p>
+
+  <a href="index.html">Kembali</a>
+</body>
+</html>
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  padding: 20px;
+}
+
+/* Judul */
+h1, h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #2c3e50;
+}
+
+/* Paragraf */
+p {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Navigasi */
+nav {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  background-color: #3498db;
+  padding: 8px 15px;
+  margin: 0 5px;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  background-color: #2980b9;
+}
+
+/* Tabel Jadwal */
+table {
+  margin: auto;
+  border-collapse: collapse;
+  width: 70%;
+  background-color: white;
+}
+
+th, td {
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #3498db;
+  color: white;
+}
+
+tr:nth-child(even) {
+  background-color: #ecf0f1;
+}
+
+/* List Progres */
+ul {
+  width: 40%;
+  margin: auto;
+  list-style: none;
+}
+
+ul li {
+  background-color: white;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-left: 5px solid #2ecc71;
+}
+
+/* Link kembali */
+a {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
